@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservix | R2 Workflow Simulator</title>
+<style>
+:root{color-scheme:dark;--base:#0b1728;--panel:#122237;--line:#30465d;--muted:#a6b9cc;--ink:#edf5ff;--cyan:#61dfcb}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:15px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 22px 56px}header{border-bottom:1px solid var(--line);margin-bottom:24px;padding-bottom:22px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.13em;color:var(--cyan)}h1{font-size:clamp(28px,5vw,43px);line-height:1.12;margin:10px 0}h2{font-size:21px;margin:0 0 14px}p{margin:0 0 14px;color:var(--muted)}.notice{background:#173835;border:1px solid #3b756a;padding:12px 16px;border-radius:12px;color:#c7f4e9}.layout{display:grid;grid-template-columns:minmax(0,310px) minmax(0,1fr);gap:18px;margin-top:20px}.panel{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:20px}.choices{display:grid;gap:8px;margin-bottom:20px}button,select{font:inherit;color:var(--ink);background:#0c1a2c;border:1px solid #41556c;border-radius:9px;padding:10px;cursor:pointer}button.route{text-align:left}button.route[aria-pressed="true"]{border-color:var(--cyan);background:#16403e;color:#b4f8e8}button:focus-visible,select:focus-visible{outline:3px solid #90e3ff;outline-offset:3px}label{display:block;font-weight:600;margin:14px 0 5px}select{width:100%}.run{display:block;width:100%;margin-top:20px;background:var(--cyan);color:#08241f;font-weight:800;border:0}.run:hover{background:#a0f8e7}.summary{border-left:3px solid var(--cyan);background:#102e31;padding:12px 14px;border-radius:8px;color:#c6f3ea;margin:12px 0 20px}.trace{list-style:none;padding:0;margin:0}.trace li{position:relative;display:flex;gap:12px;align-items:flex-start;padding:0 0 14px}.trace li:not(:last-child):before{content:"";position:absolute;left:15px;top:31px;width:1px;height:calc(100% - 27px);background:#637c92}.step{border:1px solid #507085;border-radius:50%;width:31px;height:31px;flex:none;display:grid;place-items:center;font:700 12px monospace;color:#b8d8ee;background:#142c40}.card{flex:1;min-width:0;border:1px solid var(--line);border-radius:9px;padding:9px 13px;background:#0e1d2e}.card strong{display:block}.kind{font-size:12px;color:var(--cyan);font-weight:700}.condition{color:#c3d3e4;font-size:13px}.stop{color:#f9cc8b}.metrics{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.metric{font-size:13px;color:#c2d2e3;border:1px solid var(--line);padding:6px 10px;border-radius:8px}.fixture{margin-top:20px}.fixture pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#d7ecff;background:#0b1728;border:1px solid var(--line);border-radius:8px;padding:12px;font:13px/1.5 monospace}footer{font-size:13px;color:var(--muted);margin-top:22px}@media(max-width:720px){main{padding:24px 14px}.layout{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<header><div class="eyebrow">RESERVIX / AUTOMATION ENGINEERING</div><h1>R2 event workflow simulator</h1><p>Explore illustrative customer automation for the four public architecture routes using entirely fictional events and state.</p><div class="metrics"><span class="metric">4 illustrative event types</span><span class="metric">Synthetic routing logic</span><span class="metric">No network requests</span></div></header>
+<div class="notice"><strong>Offline simulation.</strong> No real messages, API calls, webhooks, customer records or external credentials. This is not a live Make.com execution.</div>
+<div class="layout">
+<section class="panel"><h2>Configure an event</h2><div class="choices" role="group" aria-label="Event type">
+<button class="route" data-route="missed" aria-pressed="true">Missed call</button>
+<button class="route" data-route="question" aria-pressed="false">Customer question</button>
+<button class="route" data-route="book" aria-pressed="false">Booking intent</button>
+<button class="route" data-route="menu" aria-pressed="false">Menu intent</button>
+</div><label for="record">Matching record</label><select id="record"><option value="no">No record</option><option value="yes">Existing record</option></select>
+<div id="status-wrap" hidden><label for="status">Business status</label><select id="status"><option value="free">Free</option><option value="busy">Busy</option></select></div>
+<button class="run" id="run">Run simulation</button><div class="fixture"><h2>Example event</h2><pre id="fixture"></pre></div>
+</section>
+<section class="panel" aria-live="polite"><h2>Simulated event trace</h2><div class="summary" id="summary"></div><ol class="trace" id="trace"></ol></section>
+</div>
+<footer>Illustrative portfolio companion to the R2 architecture. All event fields, actions, message text and simulation logic are newly written examples, not exported modules, configuration mappings, production behavior, or an API contract.</footer>
+</main>
+<script>
+"use strict";
+// Illustrative logic and fictional data only. No copied configuration or network calls.
+const step=(service,description,condition_summary="")=>({service,description,condition_summary});
+function simulate(route,existing,busy){
+ const steps=[step("Mock webhook","Receive fictional event"),step("JSON","Read synthetic event payload"),step("Router","Choose illustrative event type")];
+ const add=(service,description,condition)=>steps.push(step(service,description,condition));
+ let outcome;
+ if(route==="missed"){
+  add("Mock record store","Check example missed-call record");
+  if(existing)return {steps,outcome:"A matching demo record was found. No message is simulated.",stop:"Illustrative duplicate check"};
+  add("Mock record store","Create synthetic follow-up record");
+  add("Mock SMS","Preview a follow-up message: Sorry we missed your call!");
+  outcome="A fictional follow-up message was prepared.";
+ } else if(route==="question"){
+  add("Mock record store","Read fictional question state");
+  add("Router","Evaluate example availability and record existence");
+  add("Mock record store",existing?"Update demo inquiry":"Create demo inquiry");
+  if(busy){outcome="The fictional business is busy; the example inquiry is recorded for follow-up.";}
+  else{add("Mock SMS","Preview a response: Thanks for your question! How can we help?");outcome="A fictional question response was prepared.";}
+ } else if(route==="book"||route==="menu"){
+  add("Mock record store","Read example customer state");
+  add("Mock SMS",route==="book"?"Preview message: Choose a time in our example scheduler.":"Preview message: Our example services are haircut and styling.");
+  add("Mock record store",existing?"Update demo state":"Create demo state");
+  outcome=route==="book"?"A fictional booking-intent message was prepared.":"A fictional menu message was prepared.";
+ } else throw new Error("Unknown event");
+ add("Mock webhook","Generate example acknowledgement");
+ return {steps,outcome};
+}
+const names={missed:"MISSED_CALL",question:"QUESTION",book:"BOOK",menu:"MENU"};
+let route="missed";
+const record=document.getElementById("record"),status=document.getElementById("status"),trace=document.getElementById("trace"),fixture=document.getElementById("fixture"),summary=document.getElementById("summary");
+function input(){return {event:names[route],example_customer:"Demo Customer",example_record_exists:record.value==="yes",...(route==="question"?{example_business_status:status.value}:{}),example_only:true}}
+function sync(){document.getElementById("status-wrap").hidden=route!=="question";fixture.textContent=JSON.stringify(input(),null,2);}
+function node(n,m){const li=document.createElement("li");const step=document.createElement("span");step.className="step";step.textContent=n;const card=document.createElement("div");card.className="card";const kind=document.createElement("div");kind.className="kind";kind.textContent=m.service;const title=document.createElement("strong");title.textContent=m.description;card.append(kind,title);if(m.condition_summary){const condition=document.createElement("div");condition.className="condition";condition.textContent=m.condition_summary;card.append(condition)}li.append(step,card);return li;}
+function run(){sync();const result=simulate(route,record.value==="yes",status.value==="busy");summary.textContent=result.outcome;trace.replaceChildren(...result.steps.map((step,i)=>node(i+1,step)));if(result.stop){const li=document.createElement("li");li.className="stop";li.textContent="Blocked: "+result.stop;trace.append(li)}}
+document.querySelectorAll(".route").forEach(button=>button.addEventListener("click",()=>{route=button.dataset.route;document.querySelectorAll(".route").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));run();}));
+record.addEventListener("change",run);status.addEventListener("change",run);document.getElementById("run").addEventListener("click",run);run();
+</script></body></html>

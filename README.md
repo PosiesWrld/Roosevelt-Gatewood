@@ -26,7 +26,7 @@ focus:        Infrastructure, systems, platforms, automation
 | Project | What I built or am developing | Status |
 | :--- | :--- | :--- |
 | **[Enterprise Hybrid Cloud & Infrastructure Lab](projects/enterprise-infrastructure-lab.md)** | Windows Server 2025, Active Directory, Microsoft Entra Cloud Sync, segmented Azure VNets, private DNS, NAT Gateway and Linux compute. Includes architecture and real troubleshooting. | Active · [Public repository](https://github.com/PosiesWrld/enterprise-infrastructure-lab) |
-| **[Reservix Automation Platform](projects/reservix.md)** | Missed-call recovery workflow integrating Twilio and Make.com through APIs and webhooks; tested in a small-business pilot. | Pilot validated · Case study |
+| **[Reservix Automation Platform](projects/reservix.md)** | Event-driven customer automation integrating Make.com, Google Sheets and Twilio; four event routes, a labeled architecture overview and an illustrative offline demo. | Pilot validated · Case study & demo |
 | **Pagence** | Document-intelligence product for extracting tabular information from PDFs and images into Excel workbooks. | In development · Private source |
 | **InfraSight** | AI infrastructure manager concept focused on operational health, incident investigation and predicting the impact of infrastructure changes. | Concept / prototype planning · Private |
 | **Hybrid Infrastructure & Reliability Platform** | Planned expansion of the enterprise lab into virtualization, monitoring, endpoint management, configuration automation, recovery, and infrastructure reliability. | Roadmap |
