@@ -39,11 +39,11 @@ The following reflects professional experience, lab work, and active study; it i
 | Domain | Technologies |
 | :--- | :--- |
 | **Cloud & identity** | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Entra ID](https://img.shields.io/badge/Entra_ID-2563EB?style=flat-square) · Azure VMs · Managed Disks · Storage Accounts · Entra Cloud Sync |
-| **Systems & endpoint** | ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) · AD DS · Group Policy · NTFS/SMB · SCCM · SSH |
+| **Systems & endpoint** | ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white) ![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white) · AD DS · Group Policy · NTFS/SMB · SCCM · SSH |
 | **Networking** | TCP/IP · DNS · DHCP · VNets · VNet peering · NSGs · NAT Gateway · Private DNS · VPN · Azure Network Watcher |
 | **Scripting & automation** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) · REST APIs · JSON · Webhooks |
 | **Security** | RBAC · MFA · Least privilege · IAM · Access control · Network segmentation |
-| **Actively developing** | ![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=flat-square&logo=redhat&logoColor=white) · Git · backend engineering · Linux systems administration |
+| **Actively developing** | Git · backend engineering · Linux systems administration |
 | **Planned lab expansion** | Proxmox · Docker · Ansible · Grafana · Infrastructure as Code · CI/CD · Intune |
 
 ## Professional experience
