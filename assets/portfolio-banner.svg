@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Roosevelt Gatewood III</title>
+  <desc id="desc">Cloud, platform and infrastructure engineering. University of Tampa, cybersecurity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0B1426"/>
+      <stop offset="0.62" stop-color="#102741"/>
+      <stop offset="1" stop-color="#124E56"/>
+    </linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#82DBE6" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#6EE7D2"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+  <path d="M28 252H1172" stroke="#81B7C6" stroke-opacity=".22"/>
+  <rect x="54" y="48" width="62" height="4" rx="2" fill="url(#line)"/>
+  <text x="54" y="83" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3.2" fill="#8EF1DF">ENGINEERING PORTFOLIO</text>
+  <text x="54" y="148" font-family="Arial, sans-serif" font-size="57" font-weight="700" fill="#F5F9FD" letter-spacing="-1.6">Roosevelt Gatewood III</text>
+  <text x="57" y="191" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="#D5E7F0">Cloud, Platform &amp; Infrastructure Engineering</text>
+  <text x="58" y="222" font-family="Arial, sans-serif" font-size="19" fill="#9BB5C7">Cybersecurity · University of Tampa · Class of 2028</text>
+  <g opacity=".9">
+    <path d="M927 49H1086L1145 113V205L1086 249H927L868 205V113Z" fill="none" stroke="#80D9DF" stroke-opacity=".28" stroke-width="1.5"/>
+    <path d="M1006 49V104M927 49L967 122M1086 49L1046 122M868 113L967 122M1145 113L1046 122M868 205L967 189M1145 205L1046 189M927 249L967 189M1086 249L1046 189M1006 210V249" stroke="#81D8E4" stroke-opacity=".42" stroke-width="1.5" fill="none"/>
+    <path d="M1006 104L1046 122V189L1006 210L967 189V122Z" fill="#183B50" stroke="#86E6DF" stroke-width="2"/>
+    <path d="M981 140H1032M981 157H1032M981 174H1032" stroke="#D0F5F2" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#8FF1DB">
+      <circle cx="927" cy="49" r="4"/><circle cx="1086" cy="49" r="4"/><circle cx="868" cy="113" r="4"/><circle cx="1145" cy="113" r="4"/><circle cx="868" cy="205" r="4"/><circle cx="1145" cy="205" r="4"/><circle cx="927" cy="249" r="4"/><circle cx="1086" cy="249" r="4"/>
+    </g>
+    <circle cx="1006" cy="49" r="5.5" fill="#6EE7D2"/><circle cx="1006" cy="249" r="5.5" fill="#60A5FA"/>
+  </g>
+  <text x="54" y="278" font-family="Arial, sans-serif" font-size="15" letter-spacing="2" fill="#B6CFDB">SYSTEMS · AUTOMATION · SECURITY</text>
+</svg>
